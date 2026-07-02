@@ -1,0 +1,693 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:#0f172a;
+    color:#fff;
+    display:flex;
+}
+
+/* ===========================
+   SIDEBAR
+=========================== */
+
+.sidebar{
+
+    width:260px;
+    height:100vh;
+
+    position:fixed;
+
+    background:rgba(17,24,39,.85);
+
+    backdrop-filter:blur(25px);
+
+    border-right:1px solid rgba(255,255,255,.08);
+
+    padding:30px 20px;
+
+}
+
+.logo{
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    margin-bottom:45px;
+
+}
+
+.logo i{
+
+    font-size:35px;
+    color:#3b82f6;
+
+}
+
+.logo h2{
+
+    font-size:26px;
+    font-weight:700;
+
+}
+
+/* MENU */
+
+.sidebar nav{
+
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+
+}
+
+.sidebar a{
+
+    text-decoration:none;
+
+    color:#cbd5e1;
+
+    padding:15px;
+
+    border-radius:14px;
+
+    display:flex;
+
+    gap:14px;
+
+    align-items:center;
+
+    transition:.35s;
+
+}
+
+.sidebar a i{
+
+    width:20px;
+    text-align:center;
+
+}
+
+.sidebar a:hover{
+
+    background:linear-gradient(90deg,#2563eb,#7c3aed);
+
+    color:white;
+
+    transform:translateX(8px);
+
+    box-shadow:0 10px 25px rgba(59,130,246,.35);
+
+}
+
+.sidebar .active{
+
+    background:linear-gradient(90deg,#2563eb,#7c3aed);
+
+    color:white;
+
+}
+
+/* ===========================
+   CONTEÚDO
+=========================== */
+
+.main{
+
+    margin-left:260px;
+
+    width:100%;
+
+    padding:35px;
+
+}
+
+/* HEADER */
+
+header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:40px;
+
+}
+
+header h1{
+
+    font-size:34px;
+
+}
+
+header p{
+
+    color:#94a3b8;
+
+}
+
+.header-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+/* PESQUISA */
+
+.search{
+
+    width:280px;
+
+    background:#1e293b;
+
+    border-radius:50px;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:12px 18px;
+
+}
+
+.search i{
+
+    color:#94a3b8;
+
+}
+
+.search input{
+
+    flex:1;
+
+    border:none;
+
+    background:none;
+
+    color:white;
+
+    margin-left:10px;
+
+    outline:none;
+
+}
+
+/* NOTIFICAÇÃO */
+
+.notification{
+
+    width:50px;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+
+    color:white;
+
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+.notification:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:0 0 20px #3b82f6;
+
+}
+
+/* PERFIL */
+
+.profile{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.avatar{
+
+    width:50px;
+
+    height:50px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:linear-gradient(135deg,#06b6d4,#2563eb);
+
+    font-weight:bold;
+
+    font-size:18px;
+
+}
+
+.profile span{
+
+    color:#94a3b8;
+
+}
+
+/* ===========================
+   CARDS ESTATÍSTICAS
+=========================== */
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+
+    margin-bottom:45px;
+
+}
+
+.stat-card{
+
+    padding:30px;
+
+    border-radius:22px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    transition:.35s;
+
+    cursor:pointer;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 25px 40px rgba(0,0,0,.35);
+
+}
+
+.stat-card i{
+
+    font-size:42px;
+
+    margin-bottom:20px;
+
+}
+
+.stat-card h2{
+
+    font-size:34px;
+
+}
+
+.stat-card p{
+
+    margin-top:8px;
+
+    opacity:.9;
+
+}
+
+/* CORES */
+
+.blue{
+
+    background:linear-gradient(135deg,#2563eb,#38bdf8);
+
+}
+
+.red{
+
+    background:linear-gradient(135deg,#dc2626,#fb7185);
+
+}
+
+.green{
+
+    background:linear-gradient(135deg,#16a34a,#22c55e);
+
+}
+
+.purple{
+
+    background:linear-gradient(135deg,#7c3aed,#a855f7);
+
+}
+
+/* TÍTULO */
+
+.title{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+/* BOTÃO */
+
+.btn-primary{
+
+    border:none;
+
+    padding:15px 25px;
+
+    border-radius:14px;
+
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    transition:.3s;
+
+}
+
+.btn-primary:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 15px 30px rgba(59,130,246,.45);
+
+}
+/* ===========================
+   GRID DAS MÁQUINAS
+=========================== */
+
+.machines{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:25px;
+
+}
+
+/* ===========================
+   CARD DA MÁQUINA
+=========================== */
+
+.machine{
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:22px;
+
+    padding:25px;
+
+    position:relative;
+
+    transition:.35s;
+
+    overflow:hidden;
+
+}
+
+.machine:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 25px 50px rgba(0,0,0,.5);
+
+}
+
+/* LED STATUS */
+
+.status{
+
+    width:12px;
+
+    height:12px;
+
+    border-radius:50%;
+
+    position:absolute;
+
+    top:18px;
+
+    right:18px;
+
+    box-shadow:0 0 12px currentColor;
+
+}
+
+/* TÍTULOS */
+
+.machine h3{
+
+    margin-bottom:12px;
+
+    font-size:18px;
+
+}
+
+/* TEXTO */
+
+.machine p,
+.machine span{
+
+    display:block;
+
+    margin:6px 0;
+
+    color:#cbd5e1;
+
+}
+
+/* ===========================
+   BOTÕES DAS MÁQUINAS
+=========================== */
+
+.machine button{
+
+    width:100%;
+
+    margin-top:18px;
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:14px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+/* BOTÃO PADRÃO */
+
+.machine button:hover{
+
+    transform:scale(1.03);
+
+}
+
+/* ===========================
+   STATUS - CORES
+=========================== */
+
+/* DISPONÍVEL */
+
+.free .status{
+
+    background:#22c55e;
+
+    color:#22c55e;
+
+}
+
+.free button{
+
+    background:linear-gradient(135deg,#22c55e,#16a34a);
+
+    color:white;
+
+}
+
+.free button:hover{
+
+    box-shadow:0 0 25px #22c55e;
+
+}
+
+/* OCUPADA */
+
+.busy .status{
+
+    background:#ef4444;
+
+    color:#ef4444;
+
+}
+
+.busy button{
+
+    background:linear-gradient(135deg,#ef4444,#f97316);
+
+    color:white;
+
+}
+
+.busy button:hover{
+
+    box-shadow:0 0 25px #ef4444;
+
+}
+
+/* OFFLINE */
+
+.offline .status{
+
+    background:#64748b;
+
+    color:#64748b;
+
+}
+
+.offline button{
+
+    background:#334155;
+
+    color:#e2e8f0;
+
+}
+
+.offline button:hover{
+
+    box-shadow:0 0 20px #64748b;
+
+}
+
+/* ===========================
+   DETALHES VISUAIS GLOBAIS
+=========================== */
+
+/* SCROLL BAR */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:linear-gradient(180deg,#2563eb,#7c3aed);
+
+    border-radius:10px;
+
+}
+
+/* ANIMAÇÃO SUAVE ENTRADA */
+
+.machine{
+
+    animation:fadeIn .5s ease-in-out;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===========================
+   RESPONSIVO
+=========================== */
+
+@media(max-width:900px){
+
+    .sidebar{
+
+        display:none;
+
+    }
+
+    .main{
+
+        margin-left:0;
+
+    }
+
+    header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:15px;
+
+    }
+
+    .search{
+
+        width:100%;
+
+    }
+
+}

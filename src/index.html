@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberManager</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Ícones -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-gamepad"></i>
+            <h2>CyberManager</h2>
+        </div>
+
+        <nav>
+
+            <a href="#" class="active">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-desktop"></i>
+                Máquinas
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-users"></i>
+                Clientes
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Produtos
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-cash-register"></i>
+                Caixa
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-chart-line"></i>
+                Relatórios
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-gear"></i>
+                Configurações
+            </a>
+
+        </nav>
+
+    </aside>
+
+    <!-- Conteúdo -->
+
+    <main class="main">
+
+        <!-- Header -->
+
+        <header>
+
+            <div>
+
+                <h1>Painel Administrativo</h1>
+
+                <p>Controle completo da Lan House</p>
+
+            </div>
+
+            <div class="header-right">
+
+                <div class="search">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input type="text" placeholder="Pesquisar">
+
+                </div>
+
+                <button class="notification">
+
+                    <i class="fa-solid fa-bell"></i>
+
+                </button>
+
+                <div class="profile">
+
+                    <div class="avatar">
+                        A
+                    </div>
+
+                    <div>
+
+                        <h4>Atendente</h4>
+
+                        <span>Online</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Cards superiores -->
+
+        <section class="stats">
+
+            <div class="stat-card blue">
+
+                <i class="fa-solid fa-desktop"></i>
+
+                <h2>12</h2>
+
+                <p>Máquinas Livres</p>
+
+            </div>
+
+            <div class="stat-card red">
+
+                <i class="fa-solid fa-gamepad"></i>
+
+                <h2>08</h2>
+
+                <p>Máquinas em Uso</p>
+
+            </div>
+
+            <div class="stat-card green">
+
+                <i class="fa-solid fa-money-bill-wave"></i>
+
+                <h2>R$ 580</h2>
+
+                <p>Faturamento Hoje</p>
+
+            </div>
+
+            <div class="stat-card purple">
+
+                <i class="fa-solid fa-chart-pie"></i>
+
+                <h2>87%</h2>
+
+                <p>Ocupação</p>
+
+            </div>
+
+        </section>
+
+        <!-- Máquinas -->
+
+        <section>
+
+            <div class="title">
+
+                <h2>Status das Máquinas</h2>
+
+                <button class="btn-primary">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                    Nova Máquina
+
+                </button>
+
+            </div>
+
+            <div class="machines">
+
+                <!-- Card -->
+
+                <div class="machine free">
+
+                    <div class="status"></div>
+
+                    <h3>💻 Máquina 01</h3>
+
+                    <span>Disponível</span>
+
+                    <button>Liberar Máquina</button>
+
+                </div>
+
+                <div class="machine busy">
+
+                    <div class="status"></div>
+
+                    <h3>🎮 Máquina 02</h3>
+
+                    <p><strong>Cliente:</strong> João</p>
+
+                    <p><strong>Tempo:</strong> 01:28:40</p>
+
+                    <p><strong>Total:</strong> R$ 18,00</p>
+
+                    <button>Adicionar Tempo</button>
+
+                </div>
+
+                <div class="machine offline">
+
+                    <div class="status"></div>
+
+                    <h3>🖥 Máquina 03</h3>
+
+                    <span>Offline</span>
+
+                    <button>Verificar</button>
+
+                </div>
+
+                <div class="machine free">
+
+                    <div class="status"></div>
+
+                    <h3>💻 Máquina 04</h3>
+
+                    <span>Disponível</span>
+
+                    <button>Liberar Máquina</button>
+
+                </div>
+
+                <div class="machine busy">
+
+                    <div class="status"></div>
+
+                    <h3>🎮 Máquina 05</h3>
+
+                    <p><strong>Cliente:</strong> Maria</p>
+
+                    <p><strong>Tempo:</strong> 00:44:50</p>
+
+                    <p><strong>Total:</strong> R$ 42,00</p>
+
+                    <button>Adicionar Tempo</button>
+
+                </div>
+
+                <div class="machine free">
+
+                    <div class="status"></div>
+
+                    <h3>💻 Máquina 06</h3>
+
+                    <span>Disponível</span>
+
+                    <button>Liberar Máquina</button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
